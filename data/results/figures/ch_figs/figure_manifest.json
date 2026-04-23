@@ -1,0 +1,212 @@
+{
+  "F3_1_pipeline": {
+    "section": "Ch3 \u00a73.1",
+    "description": "Five-Stage Methodological Pipeline",
+    "filename": "F3_1_pipeline.png",
+    "exists": true
+  },
+  "F3_2_cooperative_concept": {
+    "section": "Ch3 \u00a73.2",
+    "description": "Cooperative Prediction Concept",
+    "filename": "F3_2_cooperative_concept.png",
+    "exists": true
+  },
+  "F3_3_experimental_design": {
+    "section": "Ch3 \u00a73.2",
+    "description": "Three-Condition Experimental Design",
+    "filename": "F3_3_experimental_design.png",
+    "exists": true
+  },
+  "F3_8_pipeline_schematic": {
+    "section": "Ch3 \u00a73.3",
+    "description": "Residual Learning Pipeline Schematic",
+    "filename": "F3_8_pipeline_schematic.png",
+    "exists": true
+  },
+  "M9_data_quality_waterfall": {
+    "section": "Ch3 \u00a73.3",
+    "description": "Data Quality Waterfall",
+    "filename": "M9_data_quality_waterfall.png",
+    "exists": true
+  },
+  "M8_split_by_plane": {
+    "section": "Ch3 \u00a73.3",
+    "description": "Train/Val/Test Split by Plane",
+    "filename": "M8_split_by_plane.png",
+    "exists": true
+  },
+  "M10_feature_dist_by_split": {
+    "section": "Ch4 \u00a74.1",
+    "description": "Feature Distribution by Split",
+    "filename": "M10_feature_dist_by_split.png",
+    "exists": true
+  },
+  "M24_feature_stats_table": {
+    "section": "Ch4 \u00a74.1",
+    "description": "Feature Statistics Reference Table",
+    "filename": "M24_feature_stats_table.png",
+    "exists": true
+  },
+  "M7_3d_orbital_config": {
+    "section": "Ch4 \u00a74.2",
+    "description": "3D Orbital Configuration",
+    "filename": "M7_3d_orbital_config.png",
+    "exists": true
+  },
+  "F3_5_plane_identification": {
+    "section": "Ch3 \u00a73.3",
+    "description": "Orbital Plane ID & Ranking",
+    "filename": "F3_5_plane_identification.png",
+    "exists": true
+  },
+  "F3_6_semantic_vs_proximity": {
+    "section": "Ch3 \u00a73.3",
+    "description": "Semantic vs Proximity Graph",
+    "filename": "F3_6_semantic_vs_proximity.png",
+    "exists": true
+  },
+  "M27_graph_node_link": {
+    "section": "Ch3 \u00a73.3",
+    "description": "Semantic Graph Node-Link Diagram",
+    "filename": "M27_graph_node_link.png",
+    "exists": true
+  },
+  "M29_node_edge_table": {
+    "section": "Ch3 \u00a73.3",
+    "description": "Node/Edge Count Summary",
+    "filename": "M29_node_edge_table.png",
+    "exists": true
+  },
+  "F3_9_drag_profile_enhanced": {
+    "section": "Ch3 \u00a73.3",
+    "description": "Multi-Panel Drag Profile",
+    "filename": "F3_9_drag_profile_enhanced.png",
+    "exists": true
+  },
+  "M37_rmse_ratio_illustration": {
+    "section": "Ch3 \u00a73.3",
+    "description": "Drag RMSE Ratio Metric",
+    "filename": "M37_rmse_ratio_illustration.png",
+    "exists": true
+  },
+  "M11_residual_heatmap": {
+    "section": "Ch4 \u00a74.3",
+    "description": "Residual Magnitude Heatmap",
+    "filename": "M11_residual_heatmap.png",
+    "exists": true
+  },
+  "M19_drag_timing_heatmap": {
+    "section": "Ch4 \u00a74.3",
+    "description": "Per-Rank Drag Timing",
+    "filename": "M19_drag_timing_heatmap.png",
+    "exists": true
+  },
+  "M6_architecture": {
+    "section": "Ch3 \u00a73.3",
+    "description": "Model Architecture Block Diagram",
+    "filename": "M6_architecture.png",
+    "exists": true
+  },
+  "F3_12_gat_attention_detail": {
+    "section": "Ch3 \u00a73.3",
+    "description": "GAT Attention Mechanism Detail",
+    "filename": "F3_12_gat_attention_detail.png",
+    "exists": true
+  },
+  "M1_training_convergence": {
+    "section": "Ch4 \u00a74.4",
+    "description": "Training Convergence Curves",
+    "filename": "M1_training_convergence.png",
+    "exists": true
+  },
+  "M2_val_ratio_trajectory": {
+    "section": "Ch4 \u00a74.4",
+    "description": "Validation Drag Ratio Trajectory",
+    "filename": "M2_val_ratio_trajectory.png",
+    "exists": true
+  },
+  "M15_M16_grad_norms_lr": {
+    "section": "Ch4 \u00a74.4",
+    "description": "Gradient Norms & LR Schedule",
+    "filename": "M15_M16_grad_norms_lr.png",
+    "exists": true
+  },
+  "M3_drag_error_boxplot": {
+    "section": "Ch4 \u00a74.5",
+    "description": "GNN vs Baseline Drag Error",
+    "filename": "M3_drag_error_boxplot.png",
+    "exists": true
+  },
+  "M4_confusion_matrix": {
+    "section": "Ch4 \u00a74.5",
+    "description": "Detection Confusion Matrix",
+    "filename": "M4_confusion_matrix.png",
+    "exists": true
+  },
+  "M5_ablation_breakdown": {
+    "section": "Ch4 \u00a74.5",
+    "description": "Ablation Contribution Breakdown",
+    "filename": "M5_ablation_breakdown.png",
+    "exists": true
+  },
+  "M13_rmse_ratio_by_amplitude": {
+    "section": "Ch4 \u00a74.5",
+    "description": "RMSE Ratio by Amplitude",
+    "filename": "M13_rmse_ratio_by_amplitude.png",
+    "exists": true
+  },
+  "M14_pred_vs_gt_scatter": {
+    "section": "Ch4 \u00a74.5",
+    "description": "Prediction vs Ground Truth",
+    "filename": "M14_pred_vs_gt_scatter.png",
+    "exists": true
+  },
+  "M21_per_plane_ratio": {
+    "section": "Ch4 \u00a74.5",
+    "description": "Per-Plane RMSE Ratio",
+    "filename": "M21_per_plane_ratio.png",
+    "exists": true
+  },
+  "M34_rmse_table": {
+    "section": "Ch4 \u00a74.5",
+    "description": "RMSE Table at Best Checkpoint",
+    "filename": "M34_rmse_table.png",
+    "exists": true
+  },
+  "M33_M36_eval_summary": {
+    "section": "Ch4 \u00a74.5",
+    "description": "Stratified Eval & Model Comparison",
+    "filename": "M33_M36_eval_summary.png",
+    "exists": true
+  },
+  "M31_anticipation_multiplane": {
+    "section": "Ch4 \u00a74.6",
+    "description": "Anticipation Multi-Plane Time Series",
+    "filename": "M31_anticipation_multiplane.png",
+    "exists": true
+  },
+  "M32_zero_shot_test": {
+    "section": "Ch4 \u00a74.6",
+    "description": "Zero-Shot Generalisation",
+    "filename": "M32_zero_shot_test.png",
+    "exists": true
+  },
+  "M35_anticipation_timing": {
+    "section": "Ch4 \u00a74.6",
+    "description": "Detection Timing Comparison",
+    "filename": "M35_anticipation_timing.png",
+    "exists": true
+  },
+  "M12_anticipation_gain_dist": {
+    "section": "Ch4 \u00a74.6",
+    "description": "Anticipation Gain Distribution",
+    "filename": "M12_anticipation_gain_dist.png",
+    "exists": true
+  },
+  "M25_wilcoxon_test": {
+    "section": "Ch4 \u00a74.6",
+    "description": "Wilcoxon Test & Bootstrap CI",
+    "filename": "M25_wilcoxon_test.png",
+    "exists": true
+  }
+}

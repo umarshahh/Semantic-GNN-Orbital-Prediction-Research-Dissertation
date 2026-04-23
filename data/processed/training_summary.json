@@ -1,0 +1,24 @@
+{
+  "best_epoch_gnn": 300,
+  "best_epoch_base": 299,
+  "best_val_ratio_gnn": 0.6832365133437164,
+  "best_val_ratio_base": 0.4940384713320229,
+  "gnn_improvement_pct": 38.3,
+  "total_train_time_s": 1117.6,
+  "n_train_scenarios": 24,
+  "n_val_scenarios": 12,
+  "hyperparams": {
+    "T_WINDOW": 60,
+    "EPOCHS": 300,
+    "LR": 0.0001,
+    "STEP_SIZE": 100,
+    "GAMMA": 0.5,
+    "GRAD_ACCUM_STEPS": 4,
+    "DRAG_WEIGHT": 10.0
+  },
+  "git_hash": "0f6f675aa8be27a30e5dc75f2694b95640fba5e0",
+  "seed": 42,
+  "device": "cuda",
+  "checkpoint_gnn": "../../data/weights/best_gnn.pth",
+  "checkpoint_base": "../../data/weights/best_baseline.pth"
+}

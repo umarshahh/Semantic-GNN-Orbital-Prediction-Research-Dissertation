@@ -1,0 +1,38 @@
+{
+  "hypothesis": {
+    "H1_wilcoxon_p": 0.0,
+    "H1_wilcoxon_verdict": "REJECT H0",
+    "H1_bootstrap_ci_low": 0.7888,
+    "H1_bootstrap_ci_high": 0.8361,
+    "H1_bootstrap_verdict": "excludes 0 \u2014 supports H1",
+    "anticipation_gain_mean_steps": -4.0,
+    "anticipation_gain_mean_seconds": -240.0,
+    "anticipation_gain_verdict": "NOT SUPPORTED (baseline leads by 4.0 steps)",
+    "ablation_edge_boost_pct_mean": 93.75,
+    "ablation_edge_boost_pct_std": 2.91,
+    "min_detectable_amplitude": 1e-07
+  },
+  "rmse": {
+    "scenarios_gnn_wins": "12/12",
+    "scenarios_total": 12,
+    "mean_ratio_gnn": 1.2432,
+    "mean_ratio_base": 0.4306
+  },
+  "detection": {
+    "f1_gnn": 0.0,
+    "f1_base": 0.0,
+    "precision_gnn": 0.0,
+    "recall_gnn": 0.0,
+    "precision_base": 0.0,
+    "recall_base": 0.0
+  },
+  "config": {
+    "T_WINDOW": 60,
+    "PRE_DRAG_STEPS": 30,
+    "DRAG_WINDOW": 80,
+    "DETECTION_K": 2.0,
+    "ANTICIPATION_K": 1.5,
+    "ANTICIPATION_SIGMA": 2.0,
+    "SEED": 42
+  }
+}

@@ -1,0 +1,434 @@
+[
+  {
+    "plane_id": 1,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 100,
+    "n_sats": 50,
+    "split": "test"
+  },
+  {
+    "plane_id": 1,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 100,
+    "n_sats": 50,
+    "split": "test"
+  },
+  {
+    "plane_id": 1,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 100,
+    "n_sats": 50,
+    "split": "test"
+  },
+  {
+    "plane_id": 1,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 100,
+    "n_sats": 50,
+    "split": "test"
+  },
+  {
+    "plane_id": 2,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 110,
+    "n_sats": 53,
+    "split": "test"
+  },
+  {
+    "plane_id": 2,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 110,
+    "n_sats": 53,
+    "split": "test"
+  },
+  {
+    "plane_id": 2,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 110,
+    "n_sats": 53,
+    "split": "test"
+  },
+  {
+    "plane_id": 2,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 110,
+    "n_sats": 53,
+    "split": "test"
+  },
+  {
+    "plane_id": 3,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 120,
+    "n_sats": 54,
+    "split": "train"
+  },
+  {
+    "plane_id": 3,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 120,
+    "n_sats": 54,
+    "split": "train"
+  },
+  {
+    "plane_id": 3,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 120,
+    "n_sats": 54,
+    "split": "train"
+  },
+  {
+    "plane_id": 3,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 120,
+    "n_sats": 54,
+    "split": "train"
+  },
+  {
+    "plane_id": 4,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 130,
+    "n_sats": 61,
+    "split": "train"
+  },
+  {
+    "plane_id": 4,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 130,
+    "n_sats": 61,
+    "split": "train"
+  },
+  {
+    "plane_id": 4,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 130,
+    "n_sats": 61,
+    "split": "train"
+  },
+  {
+    "plane_id": 4,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 130,
+    "n_sats": 61,
+    "split": "train"
+  },
+  {
+    "plane_id": 5,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 140,
+    "n_sats": 57,
+    "split": "test"
+  },
+  {
+    "plane_id": 5,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 140,
+    "n_sats": 57,
+    "split": "test"
+  },
+  {
+    "plane_id": 5,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 140,
+    "n_sats": 57,
+    "split": "test"
+  },
+  {
+    "plane_id": 5,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 140,
+    "n_sats": 57,
+    "split": "test"
+  },
+  {
+    "plane_id": 11,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 150,
+    "n_sats": 55,
+    "split": "train"
+  },
+  {
+    "plane_id": 11,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 150,
+    "n_sats": 55,
+    "split": "train"
+  },
+  {
+    "plane_id": 11,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 150,
+    "n_sats": 55,
+    "split": "train"
+  },
+  {
+    "plane_id": 11,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 150,
+    "n_sats": 55,
+    "split": "train"
+  },
+  {
+    "plane_id": 12,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 160,
+    "n_sats": 51,
+    "split": "val"
+  },
+  {
+    "plane_id": 12,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 160,
+    "n_sats": 51,
+    "split": "val"
+  },
+  {
+    "plane_id": 12,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 160,
+    "n_sats": 51,
+    "split": "val"
+  },
+  {
+    "plane_id": 12,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 160,
+    "n_sats": 51,
+    "split": "val"
+  },
+  {
+    "plane_id": 13,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 170,
+    "n_sats": 58,
+    "split": "val"
+  },
+  {
+    "plane_id": 13,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 170,
+    "n_sats": 58,
+    "split": "val"
+  },
+  {
+    "plane_id": 13,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 170,
+    "n_sats": 58,
+    "split": "val"
+  },
+  {
+    "plane_id": 13,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 170,
+    "n_sats": 58,
+    "split": "val"
+  },
+  {
+    "plane_id": 14,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 180,
+    "n_sats": 52,
+    "split": "val"
+  },
+  {
+    "plane_id": 14,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 180,
+    "n_sats": 52,
+    "split": "val"
+  },
+  {
+    "plane_id": 14,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 180,
+    "n_sats": 52,
+    "split": "val"
+  },
+  {
+    "plane_id": 14,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 180,
+    "n_sats": 52,
+    "split": "val"
+  },
+  {
+    "plane_id": 16,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 190,
+    "n_sats": 55,
+    "split": "train"
+  },
+  {
+    "plane_id": 16,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 190,
+    "n_sats": 55,
+    "split": "train"
+  },
+  {
+    "plane_id": 16,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 190,
+    "n_sats": 55,
+    "split": "train"
+  },
+  {
+    "plane_id": 16,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 190,
+    "n_sats": 55,
+    "split": "train"
+  },
+  {
+    "plane_id": 17,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 200,
+    "n_sats": 51,
+    "split": "train"
+  },
+  {
+    "plane_id": 17,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 200,
+    "n_sats": 51,
+    "split": "train"
+  },
+  {
+    "plane_id": 17,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 200,
+    "n_sats": 51,
+    "split": "train"
+  },
+  {
+    "plane_id": 17,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 200,
+    "n_sats": 51,
+    "split": "train"
+  },
+  {
+    "plane_id": 18,
+    "amplitude": -1e-07,
+    "amp_tag": "1e-07",
+    "magnitude": 1e-07,
+    "t_hit_leader": 210,
+    "n_sats": 51,
+    "split": "train"
+  },
+  {
+    "plane_id": 18,
+    "amplitude": -5e-07,
+    "amp_tag": "5e-07",
+    "magnitude": 5e-07,
+    "t_hit_leader": 210,
+    "n_sats": 51,
+    "split": "train"
+  },
+  {
+    "plane_id": 18,
+    "amplitude": -1e-06,
+    "amp_tag": "1e-06",
+    "magnitude": 1e-06,
+    "t_hit_leader": 210,
+    "n_sats": 51,
+    "split": "train"
+  },
+  {
+    "plane_id": 18,
+    "amplitude": -1e-05,
+    "amp_tag": "1e-05",
+    "magnitude": 1e-05,
+    "t_hit_leader": 210,
+    "n_sats": 51,
+    "split": "train"
+  }
+]
